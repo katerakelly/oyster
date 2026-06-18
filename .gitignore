@@ -3,19 +3,43 @@
 *.pyc
 *.ipynb_checkpoints
 __pycache__
+.pytest_cache/
+.mypy_cache/
 
 *.npy
+*.npz
 *.pkl
 
 *.swp
 *.swo
 
+.env
 .envrc
+.venv/
+venv/
 
 ## Project
 
+*.pt
 *.pth
+*.ckpt
+*.log
 *live.ipynb
 
-/output
-/output/**
+output/
+wandb/
+logs/
+checkpoints/
+runs/
+
+# Claude Code & local scratch
+CLAUDE.md
+TMAZE_guideline_v*.md
+.claude/
+
+# Personal research notes & generated figures (not shared)
+/BRIEF.md
+/FLOW_FILTER_DESIGN.md
+/FLOW_GROUNDING_AND_CFM.md
+/FLOW_LOSS_STRUCTURE.md
+/figures/
